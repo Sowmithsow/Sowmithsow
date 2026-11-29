@@ -1,35 +1,36 @@
 <div align="center">
 
-# 👋 Hi, I'm Sowmithran V
+<h1>👋 Hi, I'm <span>Sowmithran V</span></h1>
 
-### QA Automation Engineer | Java Developer
+<h3>💻 QA Automation Engineer | Java Developer</h3>
 
-*Automation Testing | Software Quality | API Testing*
+<p>
+  <b>⚡ Automation Testing</b> |
+  <b>🔵 Software Quality</b> |
+  <b>🟣 API Testing</b>
+</p>
 
-I build reliable software through testing, automation and continuous learning.
+<img src="github-banner.png" width="100%" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-sowmithran--24-black?style=for-the-badge&logo=github)](https://github.com/sowmithran-24)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/sowmithran-v)
+<br/>
 
-<div align="center">
-
-<img src="github-banner.png.jpeg" width="100%" alt="Sowmithran GitHub Banner"/>
-
+<img src="https://img.shields.io/badge/Java-Developer-orange?style=for-the-badge&logo=openjdk"/>
+<img src="https://img.shields.io/badge/Selenium-Automation-green?style=for-the-badge&logo=selenium"/>
+<img src="https://img.shields.io/badge/TestNG-Framework-red?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GenAI-Explorer-purple?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<h2>💫 About Me</h2>
 
-- 🎓 BE Electrical and Electronics Engineering graduate (CGPA: 8.83)
-- 🏢 SDET Internship / Training at Wipro Limited (2026)
-- 💻 Focused on Java and Automation Testing
-- 🧪 Hands-on practice with Selenium WebDriver and TestNG
-- 🔌 Learning REST API Testing using REST Assured and Postman
-- 🤖 Interested in Gen AI and AI-assisted Testing
-- 🚀 Passionate about building scalable automation frameworks
-
+- 🎓 BE Electrical and Electronics Engineering
+- 💼 SDET Training – Wipro
+- ☕ Java Programming
+- 🧪 Selenium WebDriver & TestNG
+- 🔌 REST Assured & Postman
+- 🤖 Exploring AI-powered Testing
 ---
 
 ## 🛠️ Technical Skills
