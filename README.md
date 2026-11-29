@@ -11,6 +11,11 @@ I build reliable software through testing, automation and continuous learning.
 [![GitHub](https://img.shields.io/badge/GitHub-sowmithran--24-black?style=for-the-badge&logo=github)](https://github.com/sowmithran-24)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/sowmithran-v)
 
+<div align="center">
+
+<img src="github-banner.png.jpeg" width="100%" alt="Sowmithran GitHub Banner"/>
+
+
 </div>
 
 ---
