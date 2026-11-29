@@ -147,12 +147,11 @@ Minor Degree: Artificial Intelligence & Data Science
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sowmithran-24&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sowmithsow&show_icons=true&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sowmithran-24&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Sowmithsow&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sowmithran-24&layout=compact&theme=tokyonight&hide_border=true)
-
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sowmithsow&layout=compact&theme=tokyonight&hide_border=true)
 </div>
 
 ---
